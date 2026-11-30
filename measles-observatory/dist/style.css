@@ -186,3 +186,45 @@ select:hover{border-color:#9cc6b9}
 .brush-label strong{font-size:13px;color:var(--ink)}
 .brush-axis line{stroke:#b9c7c1}
 #brush .handle{fill:var(--teal);rx:3}
+/* Regional comparison: pickers, key and locator map side by side */
+.compare-top{display:grid;grid-template-columns:minmax(0,1fr) minmax(280px,440px);gap:24px;padding:18px 24px 4px;align-items:start}
+.region-selects{display:flex;gap:16px;flex-wrap:wrap}
+.region-select{display:flex;flex-direction:column;flex:1;min-width:220px}
+.region-select select{height:46px;font-size:14px;font-weight:600;border-radius:10px;border-color:#d2dfd8;width:100%}
+.region-select .picker-label{display:flex;align-items:center;gap:7px}
+.sw{width:12px;height:12px;border-radius:3px;display:inline-block;border:1px solid rgba(24,61,58,.15)}
+.key-label{margin:18px 0 8px;letter-spacing:1px}
+.region-key{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:6px}
+.key-item{display:flex;align-items:baseline;gap:8px;text-align:left;background:white;border:1px solid var(--border);border-radius:8px;padding:7px 10px;color:#516963;font-size:12px}
+.key-item::before{content:'';width:10px;height:10px;border-radius:2px;background:var(--region);flex:none;align-self:center}
+.key-item b{color:var(--ink);font-weight:650;min-width:44px}
+.key-item:hover,.key-item:focus-visible{border-color:var(--region)}
+.key-item.selected{background:#f0f6f1}
+.key-item.pinned{border-color:var(--region);box-shadow:0 0 0 2px var(--region)}
+.compare-panel .region-locator{flex:none;margin:0}
+#regionMap{height:auto;max-height:230px;cursor:pointer}
+.region-locator-note{font-size:11px;text-align:center}
+.trajectories{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;padding:0 15px 15px;outline:none}
+.trajectories:focus-visible{outline:3px solid #e4b55b;outline-offset:-3px;border-radius:8px}
+.traj-card{border:1px solid #edf0ec;border-top:4px solid var(--region);border-radius:8px;padding:14px 12px 0;transition:box-shadow .15s}
+.traj-card.linked{box-shadow:0 0 0 2px var(--region)}
+.traj-head{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;flex-wrap:wrap}
+.traj-who h3{font:700 16px Manrope,sans-serif;margin:0 4px}
+.traj-who p{font-size:11px;color:var(--muted);margin:2px 4px 0}
+.traj-stats{display:grid;grid-template-columns:repeat(3,auto);gap:0 16px;background:var(--paper);border-radius:8px;padding:8px 12px;text-align:right}
+.traj-stat span{display:block;font-size:10px;color:var(--muted)}
+.traj-stat b{font:700 17px Manrope,sans-serif}
+.traj-stat b.nd{font:500 12px 'DM Sans',sans-serif;color:var(--muted)}
+.traj-stats small{grid-column:1/-1;font-size:9px;color:var(--muted);margin-top:3px}
+.traj-empty{display:grid;place-content:center;text-align:center;min-height:300px;border:2px dashed #d2dfd8;border-top-width:2px;color:var(--muted)}
+.traj-empty strong{color:var(--ink);font-size:14px}
+.traj-empty p{margin:4px 0 0;font-size:12px}
+.tip-group{display:block;margin-top:10px;font-size:12px;font-weight:700;color:#9fd6c9}
+/* Bars: selected regions stay strong, others fade; axis labels highlight too */
+.bar-faded{opacity:.25}
+.region-axis .tick{cursor:pointer}
+.region-axis .tick.tick-on text{fill:var(--ink);font-weight:700}
+#vaccineBars rect,#incidenceBars rect{cursor:pointer}
+@media(max-width:1050px){.compare-top{grid-template-columns:1fr}}
+@media(max-width:700px){.trajectories{grid-template-columns:1fr}.compare-top{padding:14px 15px 0}}
+.bar-key{display:inline-flex;align-items:center;gap:5px;margin-right:10px;color:var(--ink);font-weight:550}

@@ -13,7 +13,8 @@ Open http://127.0.0.1:8000 and press Ctrl+C to stop. No package installation is 
 
 ## Explore
 
-- **Global map:** choose measles incidence or vaccination coverage (with an MCV1/MCV2 dose toggle); scrub or play years; zoom and pan; filter by income group, Gavi eligibility and development status. Hover or keyboard-focus a country for its values, and click or press Enter to open its trends.
+- **Global map:** show measles incidence, vaccination coverage (with an MCV1/MCV2 dose toggle) or both maps side by side; scrub or play years; pinch or use +/− to zoom (scrolling scrolls the page), drag to pan, or use "Zoom to" to jump to a WHO region. The toolbar stays pinned while you scroll. Open the **Filters** dropdown to filter by income group, Gavi eligibility and development status (the ⓘ button explains Gavi). On the map, zero incidence has its own light swatch, missing data is hatched and filtered-out countries are left blank. Hover or keyboard-focus a country for its values and classifications, and click or press Enter to open its trends.
+- **Filters are per page:** the Global map and Regional comparison pages each keep their own filter settings. Trends per country ignores filters, so any country can be opened.
 - **Trends per country:** choose a country to see separate coverage and incidence panels. Brush the lower timeline to focus on a period; the stat cards show the last year of the selection (or the latest year when nothing is selected).
 - **Regional comparison:** pick any combination of Global and the six WHO regions (one chart each) and a start/end year. Trajectory charts show MCV1 (left axis, %) and incidence (right axis, per million). The stat cards and the vaccination (%) and incidence (cases per 100,000) bar charts use the end year.
   - Gavi is a global health organization that helps lower-income countries improve access to vaccines, including the measles vaccine.
@@ -44,7 +45,7 @@ Rerun the script whenever the WHO files are updated, then commit the regenerated
 - **Coverage:** WHO publishes no regional coverage in these files, so summaries are the median reporting country.
 - If a dataset includes population, coverage and incidence summaries are population weighted when every contributing row has population. The WHO data has none, so this does not apply today.
 
-Medians resist single-country outbreaks but are not official estimates. Because there are no case counts, the "Reported cases" indicator and stat are hidden. Classifications are current values applied to every year. Missing values stay blank (grey on the map) and break chart lines; MCV2 before its introduction is missing, not zero. No causal interpretation should be drawn from aligned charts.
+Medians resist single-country outbreaks but are not official estimates. Because there are no case counts, the "Reported cases" indicator and stat are hidden. Classifications are current values applied to every year. Missing values stay blank (hatched on the map) and break chart lines; MCV2 before its introduction is missing, not zero. No causal interpretation should be drawn from aligned charts.
 
 ### CSV schema
 

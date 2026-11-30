@@ -167,3 +167,22 @@ select:hover{border-color:#9cc6b9}
 /* Hint shown when someone scrolls over the map without pinching */
 .map-hint{position:absolute;top:14px;left:50%;transform:translateX(-50%);pointer-events:none;opacity:0;transition:opacity .25s;background:var(--ink);color:white;font:600 12px 'DM Sans',sans-serif;padding:7px 14px;border-radius:999px;white-space:nowrap;box-shadow:0 4px 14px rgba(24,61,58,.25)}
 .map-hint.show{opacity:1}
+/* Trend series: line samples in legends and tooltips (MCV2 dashed so doses differ without color) */
+:root{--mcv1:#1f5a7a;--mcv2:#8467b5;--incidence:#d58b51}
+.key-line{display:inline-flex;align-items:center;gap:7px;color:var(--ink);font-weight:550}
+.key-line::before,.tip-line{content:'';display:inline-block;width:20px;height:0;border-top:3px solid var(--line)}
+.key-line.mcv1,.tip-line.mcv1{--line:var(--mcv1)}
+.key-line.mcv2,.tip-line.mcv2{--line:var(--mcv2)}
+.key-line.incidence,.tip-line.incidence{--line:var(--incidence)}
+.key-line.mcv2::before,.tip-line.mcv2{border-top-style:dashed}
+.tip-series{display:inline-flex;align-items:center;gap:7px}
+.tip-line.mcv1{--line:#7fb6d9}
+.tip-line.mcv2{--line:#b9a3e3}
+/* Linked hover across both trend charts */
+.hover-rule{stroke:var(--ink);stroke-width:1;stroke-dasharray:3 3;pointer-events:none}
+#trendCharts:focus-visible{outline:3px solid #e4b55b;outline-offset:2px;border-radius:6px}
+/* Timeline brush: year labels, visible handles, current range */
+.brush-label{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;font-size:11px;padding:6px 24px 0}
+.brush-label strong{font-size:13px;color:var(--ink)}
+.brush-axis line{stroke:#b9c7c1}
+#brush .handle{fill:var(--teal);rx:3}

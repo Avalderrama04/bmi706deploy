@@ -131,7 +131,8 @@ select:hover{border-color:#9cc6b9}
 /* Summary stats sit in a labeled box so it's clear whose numbers they are */
 .stats-box{flex:1;min-width:0;background:white;border:1px solid var(--border);border-radius:10px;padding:14px 16px 16px}
 .stats-heading{display:flex;align-items:baseline;gap:6px 12px;margin-bottom:10px;flex-wrap:wrap}
-.stats-heading h2,#trendTitle{font-size:17px}
+.stats-heading h2{font-size:17px}
+#trendTitle{font-size:24px;letter-spacing:-.4px}
 .stats-heading span{font-size:11px;color:var(--muted)}
 .stats-box .stat{background:var(--paper);border-color:transparent}
 .stats-row .stats-box .stats{margin-bottom:0}
@@ -240,3 +241,5 @@ nav{margin-top:18px}
 /* Trends: country classifications beside the chart title */
 .trend-heading{display:flex;align-items:baseline;gap:4px 12px;flex-wrap:wrap}
 .trend-meta{font-size:12px;color:var(--muted)}
+/* Trends per country: breathing room between the country title and the charts */
+#trendCharts{padding-top:22px}

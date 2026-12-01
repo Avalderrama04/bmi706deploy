@@ -181,22 +181,18 @@ select:hover{border-color:#9cc6b9}
 /* Linked hover across both trend charts */
 .hover-rule{stroke:var(--ink);stroke-width:1;stroke-dasharray:3 3;pointer-events:none}
 #trendCharts:focus-visible{outline:3px solid #e4b55b;outline-offset:2px;border-radius:6px}
-/* Timeline brush: year labels, visible handles, current range */
-.brush-label{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;font-size:11px;padding:16px 24px 0}
-#trendsView #brush{margin-bottom:8px;border-bottom:1px solid #edf0ec}
-.brush-label strong{font-size:13px;color:var(--ink)}
-.brush-axis line{stroke:#b9c7c1}
-#brush .handle{fill:var(--teal);rx:3}
 /* Regional comparison: pickers, key and locator map side by side */
-.compare-top{display:flex;justify-content:center;padding:14px 24px 4px}
-.compare-top .region-locator{width:min(100%,440px)}
+.compare-head{display:flex;align-items:flex-start;gap:18px;padding-right:19px}
+.compare-intro{flex:1;min-width:0}
+.compare-head .region-locator{flex:0 0 250px;padding-top:16px}
+.compare-head .region-selects{padding-top:14px}
 .region-selects{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;padding:4px 15px 10px}
 .region-select{display:flex;flex-direction:column;min-width:0}
 .region-select select{height:46px;font-size:14px;font-weight:600;border-radius:10px;border-color:#d2dfd8;width:100%}
 .region-select .picker-label{display:flex;align-items:center;gap:7px}
 .sw{width:12px;height:12px;border-radius:3px;display:inline-block;border:1px solid rgba(24,61,58,.15)}
 .compare-panel .region-locator{flex:none;margin:0}
-#regionMap{height:auto;max-height:230px}
+#regionMap{width:100%;height:auto}
 .region-locator-note{font-size:11px;text-align:center}
 .trajectories{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;padding:0 15px 15px;outline:none}
 .trajectories:focus-visible{outline:3px solid #e4b55b;outline-offset:-3px;border-radius:8px}
@@ -219,18 +215,28 @@ select:hover{border-color:#9cc6b9}
 .region-axis .tick{cursor:pointer}
 .region-axis .tick.tick-on text{fill:var(--ink);font-weight:700}
 #vaccineBars rect,#incidenceBars rect{cursor:pointer}
-@media(max-width:700px){.trajectories,.region-selects{grid-template-columns:1fr}.compare-top{padding:14px 15px 0}}
+@media(max-width:700px){.trajectories,.region-selects{grid-template-columns:1fr}.compare-head{flex-direction:column;align-items:stretch;padding-right:0}.compare-head .region-locator{flex-basis:auto;width:min(100%,300px);align-self:center;padding-top:14px}}
 .bar-key{display:inline-flex;align-items:center;gap:5px;margin-right:10px;color:var(--ink);font-weight:550}
 
 /* Trends per country: tighter summary cards so the page fits on one screen */
 body[data-view="trends"] .stat{padding:12px 18px}
 body[data-view="trends"] .stat-value{font-size:24px;margin:6px 0 3px}
 body[data-view="trends"] .stats{margin-bottom:14px}
-#trendsView .brush-label{padding-top:10px}
+
 /* Regional comparison: divider between the two-region charts and the all-region bar charts */
-#regionsView .comparison-grid{margin-top:28px;padding-top:28px;border-top:2px solid #d2dfd8}
+#regionsView .comparison-grid{margin-top:16px}
+/* Regional snapshot: a divider and heading separate the one-year bar charts from the trend comparison */
+.section-head{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap;margin-top:36px;padding-top:26px;border-top:2px solid #d2dfd8}
+.section-head h2{font:700 20px Manrope,sans-serif;margin:4px 0 0}
+.section-head p{font-size:12px;color:var(--muted);margin:5px 0 0}
+.snap-year{display:flex;flex-direction:column;gap:6px}
+.snap-year select{height:42px;min-width:190px;font-size:14px;font-weight:600;border-radius:10px;border-color:#d2dfd8}
 /* Tighter spacing around the intro line under the header */
 main{padding-top:30px}
 @media(min-width:1550px){main{padding-top:36px}}
 .intro p{margin-bottom:14px}
 nav{margin-top:18px}
+
+/* Trends: country classifications beside the chart title */
+.trend-heading{display:flex;align-items:baseline;gap:4px 12px;flex-wrap:wrap}
+.trend-meta{font-size:12px;color:var(--muted)}

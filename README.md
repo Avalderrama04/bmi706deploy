@@ -76,7 +76,7 @@ The build step keeps measles incidence and WUENIC MCV1/MCV2 coverage, and attach
 
 ## AI use statement
 
-We used **Claude Code** to help implement interface changes based on user-study feedback, write the data download script, and draft parts of this README. Team members decided what to build and reviewed and tested every change. 
+We used **Claude Code** to help implement interface changes based on our design sketches, ideas, and user-study feedback, and draft parts of this README. We also used **ChatGPT** to help with deploying and using Render. Team members decided what to build and reviewed each change. 
 
 ## Third-party libraries and licenses
 

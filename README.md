@@ -2,7 +2,7 @@
 
 An interactive dashboard for exploring measles incidence and vaccination coverage by country, year and WHO region. It has three linked views: a **Global map**, **Trends per country** and a **Regional comparison**. It is built with JavaScript and [D3.js](https://d3js.org), and runs entirely in the browser; Python prepares the data and serves the files.
 
-**Live demo:** https://bmi706deploy.onrender.com (hosted on Render's free plan, so the first load after a quiet period can take up to a minute)
+**Live demo:** https://bmi706deploy.onrender.com (hosted on Render's free plan)
 
 ## Install and run
 
